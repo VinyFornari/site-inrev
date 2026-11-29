@@ -26,7 +26,7 @@ function SolutionsIntro() {
                 color: 'var(--text-dark)', letterSpacing: '-0.02em',
                 marginBottom: 24, textWrap: 'balance'
               }}>
-                Inteligência Artificial como alavanca de negócio
+                Primeiro o negócio. Depois a IA.
               </h2>
             </SR>
             <SR delay={200}>
@@ -34,10 +34,11 @@ function SolutionsIntro() {
                 fontSize: 'clamp(16px, 1.2vw, 18px)', lineHeight: 1.75,
                 color: 'var(--text-muted)', marginBottom: 40
               }}>
-                Somos uma consultoria orientada por IA. Ajudamos PMEs a entender
-                onde e como aplicar inteligência artificial na operação, com foco em
-                resultados práticos: mais eficiência, mais performance e mais agilidade
-                no dia a dia da sua empresa.
+                É comum começar pela ferramenta e depois procurar onde usá-la. Nós
+                fazemos o caminho inverso: entendemos como o seu negócio ganha, onde
+                trava e o que o cliente valoriza, e só então definimos onde a IA ajuda.
+                IA é ferramenta: amplifica o que já funciona, e também amplifica a
+                bagunça.
               </p>
             </SR>
             <SR delay={300}>
@@ -51,10 +52,10 @@ function SolutionsIntro() {
               display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16
             }}>
               {[
-                { num: '01', title: 'Mentoria', desc: 'Direcionamento estratégico para aplicar IA no negócio' },
-                { num: '02', title: 'Capacitação', desc: 'Equipes preparadas para dominar ferramentas de IA' },
-                { num: '03', title: 'Automação', desc: 'Processos inteligentes que eliminam trabalho manual' },
-                { num: '04', title: 'Inteligência de Negócio', desc: 'Decisões baseadas em inteligência e evidências' },
+                { num: '01', title: 'Mentoria', desc: 'Olhar estratégico sobre o negócio, com IA onde fizer sentido' },
+                { num: '02', title: 'Capacitação', desc: 'Equipe que sabe usar a ferramenta a favor do negócio' },
+                { num: '03', title: 'Automação', desc: 'O trabalho repetitivo fora do caminho' },
+                { num: '04', title: 'Inteligência de Negócio', desc: 'Decisão com dado, não com achismo' },
               ].map((item, i) => (
                 <div key={i} style={{
                   padding: '28px 28px', borderRadius: 14,
@@ -132,28 +133,28 @@ const expertiseData = [
     icon: 'strategy',
     color: 'var(--accent-neon)',
     title: 'Estratégia & Mentoria em IA',
-    desc: 'Orientamos donos de negócio e lideranças na jornada de adoção de IA. Diagnóstico de maturidade, roadmap de implementação e mentoria contínua para transformar inteligência artificial em vantagem competitiva real.',
+    desc: 'Orientamos donos de negócio e lideranças na jornada de adoção de IA, com mentoria sobre o negócio e sobre como orquestrar a IA com sentido e clareza. Diagnóstico de maturidade, roadmap de implementação e acompanhamento contínuo para transformar inteligência artificial em vantagem competitiva real.',
   },
   {
     num: '02',
     icon: 'training',
     color: 'var(--accent-cyan)',
     title: 'Capacitação & Cultura de IA',
-    desc: 'Treinamos equipes para dominar ferramentas de IA no dia a dia. Workshops práticos, capacitação contínua e construção de uma cultura de inovação que permeia toda a organização.',
+    desc: 'Treinamos equipes para usar as ferramentas de IA no dia a dia, a serviço do trabalho que já fazem. Workshops práticos, capacitação contínua e uma cultura de inovação que se espalha pela organização.',
   },
   {
     num: '03',
     icon: 'automation',
     color: 'var(--accent-magenta)',
     title: 'Automação Inteligente',
-    desc: 'Automatizamos processos internos com IA, desde workflows e tarefas repetitivas até chatbots e assistentes de atendimento ao cliente. Menos trabalho manual, mais eficiência operacional.',
+    desc: 'Primeiro entendemos o processo, depois automatizamos. Workflows, tarefas repetitivas, chatbots e assistentes de atendimento ao cliente, para a sua equipe focar no que exige gente.',
   },
   {
     num: '04',
     icon: 'data',
     color: 'var(--accent-blue)',
     title: 'Dados & Inteligência de Negócio',
-    desc: 'Transformamos dados em decisões estratégicas. Análise inteligente, indicadores automatizados e BI potencializado por IA para que sua empresa tome decisões baseadas em evidências.',
+    desc: 'Transformamos dados em decisões. Análise inteligente, indicadores automatizados e BI potencializado por IA para decidir com evidências e acompanhar como o negócio performa.',
   },
 ];
 
@@ -189,8 +190,8 @@ function CoreExpertise() {
             textWrap: 'balance'
           }}>
             <span style={{ color: 'var(--accent-neon)', fontSize: '1.4em', lineHeight: 0 }}>"</span>
-            A inteligência artificial não é mais o futuro. É a ferramenta mais poderosa
-            disponível hoje para PMEs que querem crescer com mais eficiência
+            A IA amplifica o que a sua empresa já faz. Se o processo é bom, ele fica
+            melhor. Se está bagunçado, a bagunça cresce. Por isso o olhar começa no negócio.
             <span style={{ color: 'var(--accent-neon)', fontSize: '1.4em', lineHeight: 0 }}>"</span>
           </blockquote>
         </SR>
@@ -201,9 +202,10 @@ function CoreExpertise() {
             color: 'rgba(255,255,255,0.45)', maxWidth: 700, marginBottom: 64
           }}>
             Muitos empresários enxergam o potencial da IA, mas não sabem por onde
-            começar. Nós identificamos as alavancas certas do seu negócio e
-            direcionamos a aplicação de IA com foco em inovação, eficiência,
-            performance e agilidade.
+            começar. Começamos pelo negócio, não pela ferramenta: entendemos como a
+            empresa ganha, onde trava e como performar melhor, e direcionamos a IA
+            para onde ela amplifica de verdade, ensinando o dono a orquestrá-la com
+            sentido e clareza.
           </p>
         </SR>
 
@@ -267,7 +269,7 @@ function CoreExpertise() {
 
         <SR delay={700}>
           <div style={{ marginTop: 56 }}>
-            <CTAButton text="Fale com um Especialista" variant="outline"
+            <CTAButton text="Fale com vendas" variant="outline"
               href="https://wa.me/5516997557604" />
           </div>
         </SR>
@@ -300,7 +302,7 @@ function AboutSection() {
                 color: 'var(--text-dark)', letterSpacing: '-0.02em',
                 marginBottom: 32, textWrap: 'balance'
               }}>
-                Seu parceiro na jornada da{' '}
+                Mentoria de negócios para a{' '}
                 <span style={{
                   color: 'var(--accent-neon)'
                 }}>nova economia</span>
@@ -311,10 +313,11 @@ function AboutSection() {
                 fontSize: 'clamp(15px, 1.1vw, 17px)', lineHeight: 1.8,
                 color: 'var(--text-muted)', marginBottom: 24
               }}>
-                A Inrev existe para guiar pequenas e médias empresas neste novo
-                momento dos negócios. Sabemos que muitos empresários enxergam o
-                potencial da IA, mas não sabem por onde começar, como aplicá-la
-                na operação e como adaptar o negócio à nova economia.
+                A Inrev é uma empresa de mentoria para pequenas e médias empresas,
+                criada para ajudar donos de negócio a se adaptarem à nova economia
+                com inteligência artificial. Muitos enxergam o potencial da IA, mas
+                não sabem por onde começar nem como aplicá-la na operação. Começamos
+                pelo negócio e usamos a IA como ferramenta que amplifica o que já funciona.
               </p>
             </SR>
             <SR delay={300}>
@@ -322,9 +325,11 @@ function AboutSection() {
                 fontSize: 'clamp(15px, 1.1vw, 17px)', lineHeight: 1.8,
                 color: 'var(--text-muted)', marginBottom: 36
               }}>
-                É aí que entramos. Mapeamos as oportunidades do seu negócio, direcionamos
-                a aplicação de IA onde gera mais impacto e ajudamos você a revisitar
-                seu modelo de negócio para se manter competitivo e em constante evolução.
+                Mapeamos as oportunidades do seu negócio, direcionamos a aplicação de
+                IA onde gera mais impacto e acompanhamos a evolução da sua empresa.
+                Cada projeto conta com especialistas alocados conforme a necessidade.
+                Fundada por Vinicius M. Fornari, empresário e autor de Alta Performance
+                em Vendas B2B.
               </p>
             </SR>
             <SR delay={400}>
@@ -345,13 +350,13 @@ function AboutSection() {
                     color: 'var(--accent-neon)'
                   },
                   {
-                    title: 'IA como alavanca, não como fim',
+                    title: 'A IA amplifica, o negócio decide',
                     desc: 'Não vendemos tecnologia pela tecnologia. Usamos IA como ferramenta para resolver problemas reais: reduzir custos, ganhar tempo e tomar decisões melhores.',
                     color: 'var(--accent-cyan)'
                   },
                   {
-                    title: 'Adaptação estratégica',
-                    desc: 'Processos e posicionamento digital repensados para a nova economia.',
+                    title: 'Adaptação com critério',
+                    desc: 'Processos e posicionamento repensados para a nova economia, sem correr atrás de toda novidade. O dono aprende a orquestrar a IA com sentido e clareza.',
                     color: 'var(--accent-magenta)'
                   },
                   {
