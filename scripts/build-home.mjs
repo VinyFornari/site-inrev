@@ -101,7 +101,7 @@ async function compileApp() {
     fail('esbuild emitiu avisos');
   }
   const js = result.code;
-  for (const needle of ['/blog/', '/politica-de-privacidade/', '/politica-de-cookies/', 'instagram.com/inrev_cm', '0.1s', 'Evolving', 'ReactDOM.createRoot', 'Fale com um Especialista', '/assets/logo-inrev.png']) {
+  for (const needle of ['/blog/', '/politica-de-privacidade/', '/politica-de-cookies/', 'instagram.com/inrev_cm', '0.1s', 'Evolving', 'ReactDOM.createRoot', 'Fale com vendas', '/assets/logo-inrev.png']) {
     if (!js.includes(needle)) fail('bundle sem ' + needle);
   }
   if (js.includes('__hideSplash') || /babel/i.test(js)) fail('bundle ainda tem splash ou Babel');
@@ -124,7 +124,7 @@ function prerender(js) {
   vm.runInContext(js, ctx, { filename: 'app.js' });
   if (typeof ctx.InrevApp !== 'function') fail('bundle não expôs InrevApp');
   const markup = renderToString(React.createElement(ctx.InrevApp));
-  for (const needle of ['Evolving.', 'Fale Conosco', 'Fale com um Especialista', 'id="solutions"', 'id="expertise"', 'id="about"', 'id="contact"', '<footer', '/blog/']) {
+  for (const needle of ['Evolving.', 'Fale com vendas', 'id="solutions"', 'id="expertise"', 'id="about"', 'id="contact"', '<footer', '/blog/']) {
     if (!markup.includes(needle)) fail('pré-render sem ' + needle);
   }
   if (/class="sr[ "]/.test(markup)) fail('pré-render saiu com bloco invisível (.sr)');
@@ -152,7 +152,7 @@ function buildHtml({ appName, reactName, reactDomName, fontUrls, preloads, marku
   const meta = readSrc('meta.html').toString('utf8').trimEnd();
   const requiredMeta = [
     '<meta charset="UTF-8">',
-    'content="Consultoria de IA para PMEs em Ribeirão Preto/SP: Estratégia e Mentoria em IA, Capacitação e Cultura de IA, Automação Inteligente, Dados e Inteligência de Negócio."',
+    'content="Mentoria de negócios para PMEs em Ribeirão Preto/SP, com IA como ferramenta que amplifica o que funciona: estratégia, capacitação, automação e dados."',
     '<link rel="canonical" href="https://www.inrev.com.br/">',
     '<meta property="og:image" content="https://www.inrev.com.br/assets/logo-inrev.png">',
     '<meta property="og:url" content="https://www.inrev.com.br/">',

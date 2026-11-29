@@ -73,7 +73,7 @@ function ContactSection() {
                 <ContactInfoItem
                   icon={<PhoneIcon />}
                   label="WhatsApp"
-                  value="+55 (16) 99638-1080"
+                  value="+55 (16) 99755-7604"
                   href="https://wa.me/5516997557604"
                 />
                 <ContactInfoItem
@@ -280,7 +280,7 @@ function SiteFooter() {
               fontSize: 14, lineHeight: 1.7,
               color: 'rgba(255,255,255,0.4)', maxWidth: 280
             }}>
-              Apoiamos PMEs a se adaptarem à nova economia usando inteligência artificial como alavanca de negócio. Inovação, estratégia e tecnologia para empresas em constante evolução.
+              Mentoria de negócios para PMEs se adaptarem à nova economia, usando a IA como ferramenta que amplifica o que já funciona. Empresas em constante evolução.
             </p>
             <a href="/blog/" className="ft-link" style={{ display: 'inline-block', marginTop: 16, fontSize: 14, fontWeight: 600 }}>Blog</a>
           </div>

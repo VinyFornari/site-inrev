@@ -160,7 +160,7 @@ function Header() {
           <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
             <a href="https://wa.me/5516997557604" target="_blank" rel="noopener noreferrer"
               className="header-cta" style={{ zIndex: 110 }}>
-              Fale Conosco
+              Fale com vendas
             </a>
             <button className={`menu-toggle ${menuOpen ? 'open' : ''}`}
               onClick={() => setMenuOpen(!menuOpen)} aria-label="Menu">
@@ -284,18 +284,18 @@ function Hero() {
             fontSize: 'clamp(15px, 1.3vw, 18px)', lineHeight: 1.7,
             color: 'rgba(255,255,255,0.55)', maxWidth: 520, marginBottom: 44
           }}>
-            Apoiamos pequenas e médias empresas a se adaptarem à nova economia
-            com inteligência artificial. Revisitar o modelo de negócio, inovar na
-            jornada do cliente e se posicionar de forma competitiva na era digital.
+            Mentoria para pequenas e médias empresas se adaptarem à nova economia
+            com inteligência artificial. Olhamos primeiro para o negócio e usamos
+            a IA como ferramenta que amplifica o que já funciona.
           </p>
 
           <div className="hero-anim" style={{
             animationDelay: '0.16s',
             display: 'flex', flexWrap: 'wrap', gap: 16, alignItems: 'center'
           }}>
-            <CTAButton text="Fale com um Especialista" variant="light"
+            <CTAButton text="Fale com vendas" variant="light"
               href="https://wa.me/5516997557604" />
-            <CTAButton text="Our Solutions" variant="outline"
+            <CTAButton text="Veja a abordagem" variant="outline"
               href="#solutions" />
           </div>
         </div>
